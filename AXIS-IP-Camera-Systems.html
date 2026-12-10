@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Axis Communications network video surveillance solutions, supplied and integrated in India by JpSmartTech.">
+<title>Axis Communications Security Solutions | JpSmartTech</title>
+<style>
+:root{--blue:#0878d1;--navy:#071b32;--ink:#172638;--muted:#607184;--pale:#f2f7fb;--line:#dce6ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:13px;min-width:220px}.logo-box{width:155px;height:52px;border:1px dashed #9bb4c9;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f8fbfd;color:#6d8295;font-size:12px;text-align:center;position:relative}
+.logo-box img{max-width:100%;max-height:100%;object-fit:contain}.logo-box input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.3px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:650;color:#33485c}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:white;padding:12px 19px;border-radius:5px;font-size:13px;font-weight:700;transition:.2s}.btn:hover{background:#0564b1;transform:translateY(-1px)}
+.hero{background:linear-gradient(115deg,#061a30 0%,#0b3155 58%,#075e9d 100%);color:#fff;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-140px;top:-180px;box-shadow:0 0 0 65px rgba(255,255,255,.035),0 0 0 130px rgba(255,255,255,.025)}
+.hero-grid{min-height:510px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:42px;padding-top:62px;padding-bottom:62px;position:relative;z-index:1}
+.eyebrow{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:#7dc4ff;font-weight:800}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-1.8px;margin:17px 0 20px;max-width:680px}
+.hero p{color:#d6e6f4;font-size:17px;max-width:590px;margin:0 0 28px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn.light{background:#fff;color:#0b3155}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.55)}
+.hero-visual{min-height:330px;display:flex;align-items:center;justify-content:center;position:relative}
+.hero-visual img{width:min(100%,440px);height:350px;object-fit:contain;filter:drop-shadow(0 25px 35px rgba(0,0,0,.35))}
+.hero-note{position:absolute;bottom:4px;right:2px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:10px 14px;border-radius:5px;color:#dceeff;font-size:11px;backdrop-filter:blur(8px)}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}
+.trust-item{display:flex;gap:12px;align-items:center}.trust-icon{width:38px;height:38px;border-radius:50%;background:#e8f4ff;color:var(--blue);display:grid;place-items:center;font-weight:800}.trust-item b{display:block;font-size:13px}.trust-item span{font-size:11px;color:var(--muted)}
+section{padding:86px 0}.section-head{max-width:720px;margin-bottom:38px}.kicker{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(28px,3.5vw,42px);line-height:1.15;letter-spacing:-1px;margin:10px 0 14px;color:var(--navy)}
+.lead{font-size:16px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr .85fr;gap:65px;align-items:center}
+.about-copy p{color:#536579;font-size:15px}.about-copy .statement{font-size:20px;color:var(--navy);font-weight:650;line-height:1.45}
+.about-panel{background:var(--pale);padding:34px;border-radius:9px;border:1px solid #e2edf5}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.stat strong{font-size:32px;display:block;color:var(--blue);line-height:1.2}.stat span{font-size:12px;color:var(--muted)}
+.products{background:var(--pale)}.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.product-card{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;min-height:260px;transition:.2s}
+.product-card:hover{transform:translateY(-3px);box-shadow:0 15px 35px rgba(20,55,85,.09)}
+.product-image{background:#f7fafc;display:flex;align-items:center;justify-content:center;padding:18px;min-height:245px}
+.product-image img{width:100%;height:215px;object-fit:contain}
+.product-info{padding:27px 23px;display:flex;flex-direction:column;align-items:flex-start}
+.product-info .num{font-size:10px;letter-spacing:1.5px;color:var(--blue);font-weight:800}
+.product-info h3{font-size:22px;margin:7px 0 8px;color:var(--navy)}
+.product-info p{font-size:13px;color:var(--muted);margin:0 0 18px}
+.text-link{font-size:12px;color:var(--blue);font-weight:800;margin-top:auto}.text-link:hover{text-decoration:underline}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.why-card{padding:25px;border:1px solid var(--line);border-radius:8px}.why-card .symbol{font-size:23px;color:var(--blue)}.why-card h3{font-size:16px;color:var(--navy);margin:12px 0 7px}.why-card p{font-size:13px;color:var(--muted);margin:0}
+.cta{background:var(--navy);color:white;padding:62px 0}.cta-row{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{color:#fff;margin:0 0 8px}.cta p{color:#c3d4e3;margin:0}
+.contact{background:#f7fafc}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}
+.contact-details{background:#0a2948;color:white;padding:32px;border-radius:9px}.contact-details h3{font-size:22px;margin:0 0 10px}.contact-details p{color:#c5d8e8;font-size:13px}.detail{padding:15px 0;border-top:1px solid rgba(255,255,255,.15);font-size:13px}.detail b{display:block;color:#8dcaff;font-size:10px;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.company-form{background:white;border:1px solid var(--line);border-radius:9px;padding:30px}.company-form h3{margin:0 0 5px;color:var(--navy)}.company-form>p{font-size:12px;color:var(--muted);margin:0 0 22px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}.field label{display:block;font-size:11px;font-weight:750;color:#4c6175;margin-bottom:6px}.field input,.field textarea{width:100%;border:1px solid #d7e2eb;border-radius:5px;padding:12px;font:inherit;font-size:13px;color:var(--ink);background:#fbfdff}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field textarea:focus{outline:2px solid #b9ddfa;border-color:var(--blue)}
+.upload-help{font-size:10px;color:#73869a;margin-top:5px}
+footer{background:#06182b;color:#9db2c5;padding:25px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.disclaimer{font-size:10px;color:#7f91a2;margin-top:13px}
+@media(max-width:850px){nav{gap:13px}.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:240px}.hero-visual img{height:250px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:28px}.product-card{grid-template-columns:1fr}.product-image{min-height:190px}.product-image img{height:180px}}
+@media(max-width:600px){.wrap{width:min(100% - 30px,1160px)}.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:10px 0}.brand{min-width:0}.brand small{display:none}nav{order:3;width:100%;overflow:auto;padding:8px 0;gap:20px}nav a{white-space:nowrap}.nav>.btn{padding:10px 12px}.hero-grid{padding:50px 0}.hero p{font-size:15px}.trust-grid{grid-template-columns:1fr;gap:14px}.trust-item{padding:3px 0}section{padding:62px 0}.product-grid,.why-grid{grid-template-columns:1fr}.product-card{grid-template-columns:.85fr 1.15fr}.product-image{min-height:220px}.product-image img{height:180px}.product-info{padding:20px 16px}.product-info h3{font-size:19px}.cta-row{align-items:flex-start;flex-direction:column}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}}
+
+.product-families{margin:2px 0 18px;padding-top:12px;border-top:1px solid #e8eef3}.product-families b{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#607184;margin-bottom:8px}.family-tags{display:flex;flex-wrap:wrap;gap:6px}.family-tags span{font-size:10px;line-height:1.35;padding:5px 8px;border-radius:4px;background:#edf5fb;color:#254a68;border:1px solid #dfebf4}.product-info .text-link{display:inline-flex;align-items:center;gap:5px;background:#0878d1;color:#fff;padding:10px 13px;border-radius:4px;margin-top:12px}.product-info .text-link:hover{background:#0564b1;text-decoration:none}.category-detail{margin-top:24px;background:#fff;border:1px solid #dce6ef;border-radius:9px;padding:25px}.category-detail h3{margin:0 0 8px;color:#071b32;font-size:18px}.category-detail p{margin:0;color:#607184;font-size:13px}.category-detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px}.category-detail-grid div{background:#f5f9fc;border-radius:6px;padding:14px}.category-detail-grid strong{display:block;font-size:12px;color:#173c5d;margin-bottom:4px}.category-detail-grid span{display:block;font-size:11px;color:#607184}@media(max-width:600px){.category-detail-grid{grid-template-columns:1fr}}
+
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-980966753">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-980966753');
+</script>
+
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+  <img src="assets/logo.png" alt="Company logo" style="zoom: 0.65;" >
+  <div><strong>JpSmartTech</strong><small><strong>Axis Solutions partner · India</strong></small></div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#products">Cameras</a><a href="#why-axis">Why Axis</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+919885788990">Click Here to Call Us</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Axis Communications · Security systems · India</div>
+      <h1>See more. Secure better. Operate smarter.</h1>
+      <p>Network video surveillance solutions designed to help protect people, places and operations. We are a dealer and integrator for Axis Communications security systems in India.</p>
+      <div class="hero-actions"><a class="btn light" href="#products">Explore camera solutions</a><a class="btn outline" href="#contact">Talk to our team</a></div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-05/q6355_w_weathercap_wallmount_angle_left_2408_Productimageswithcropping.png.webp?itok=IYRQvmyd" alt="Axis PTZ network camera">
+      <div class="hero-note">Network video · Intelligent surveillance</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap trust-grid">
+  <div class="trust-item"><div class="trust-icon">01</div><div><b>Video surveillance</b><span>Network camera solutions</span></div></div>
+  <div class="trust-item"><div class="trust-icon">02</div><div><b>System integration</b><span>Solutions planned around your site</span></div></div>
+  <div class="trust-item"><div class="trust-icon">03</div><div><b>Business-focused security</b><span>Safety, insight and efficiency</span></div></div>
+</div></div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <div class="kicker">About Axis Communications</div>
+      <h2>Innovation that helps create a smarter, safer world.</h2>
+      <p class="statement">As the industry leader in video surveillance, Axis develops and supplies innovative network solutions that improve safety, security, business intelligence and operational efficiency for customers around the world.</p>
+      <p><strong>Solving customer needs together.</strong></p>
+      <p>Founded in 1984 and headquartered in Lund, Sweden, Axis has around 5,000 employees in more than 50 countries. In collaboration with thousands of technology and system integration partners, Axis is dedicated to enabling a smarter, safer world.</p>
+      <p><strong>JpSmartTech</strong> is a dealer and integrator for Axis Communications security systems in India, helping customers identify suitable camera solutions and integrate them into their security environments.</p>
+    </div>
+    <aside class="about-panel">
+      <div class="kicker">A global technology company</div>
+      <h2 style="font-size:26px">Built on innovation and collaboration.</h2>
+      <div class="stat-grid">
+        <div class="stat"><strong>1984</strong><span>Year founded</span></div>
+        <div class="stat"><strong>5,000</strong><span>Approx. employees</span></div>
+        <div class="stat"><strong>50+</strong><span>Countries</span></div>
+        <div class="stat"><strong>Global</strong><span>Partner ecosystem</span></div>
+      </div>
+      <p style="font-size:11px;color:#708397;margin:24px 0 0">Company facts supplied from the Axis Communications corporate introduction provided for this page. Verify before publication.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Explore camera categories</div>
+      <h2>Find the right view for every environment.</h2>
+      <p class="lead">Explore selected Axis network camera families. Our team can help you evaluate the right camera type for your site, coverage requirements and integration needs.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-image"><img src="https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-05/q6355_w_weathercap_wallmount_angle_left_2408_Productimageswithcropping.png.webp?itok=IYRQvmyd" alt="Axis PTZ camera product"></div>
+        <div class="product-info"><span class="num">01 / ACTIVE COVERAGE</span><h3>PTZ Cameras</h3><p>Axis PTZ cameras combine pan, tilt and optical zoom to cover wide areas and capture fine detail with one camera. Depending on model, intelligent functions can move between preset positions, automatically zoom in on detected events and integrate with other network cameras.</p><div class="product-families"><b>Product families</b><div class="family-tags"><span>AXIS M50 Series</span><span>AXIS M55 Series</span><span>AXIS P56 Series</span><span>AXIS Q60 Series</span><span>AXIS Q62 Series</span><span>AXIS Q63 Series</span><span>AXIS Q6411-LE</span><span>AXIS Q8752-E Mk II</span><span>AXIS V59 Series</span></div></div><a class="text-link" href="#contact" data-product="PTZ Cameras">Enquire about PTZ cameras →</a></div>
+      </article>
+      <article class="product-card">
+        <div class="product-image"><img src="https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2022-09/p3268_lve_w_weathershield_wall_angle_left_2112-Productimage.png.webp?itok=b3mLIqTf" alt="Axis dome network camera"></div>
+        <div class="product-info"><span class="num">02 / DISCREET MONITORING</span><h3>Dome Cameras</h3><p>Axis dome cameras use a compact protective housing that helps resist redirection, defocusing and impact while making it less obvious where the camera is pointing. The portfolio includes indoor and outdoor options for different environments and day/night monitoring.</p><div class="product-families"><b>Product families</b><div class="family-tags"><span>AXIS M30 Series</span><span>AXIS M31 Series</span><span>AXIS M32 Series</span><span>AXIS M39 Series</span><span>AXIS M42 Series</span><span>AXIS P32 Series</span><span>AXIS P34 Series</span><span>AXIS P39 Series</span><span>AXIS Q35 Series</span><span>AXIS Q36 Series</span><span>AXIS P9117-PV</span><span>AXIS Q9307-LV</span></div></div><a class="text-link" href="#contact" data-product="Dome Cameras">Enquire about dome cameras →</a></div>
+      </article>
+      <article class="product-card">
+        <div class="product-image"><img src="https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-01/p1388le_wall_angle_left_2312_Productimageswithcropping.png.webp?itok=yE8RRYld" alt="Axis box network camera"></div>
+        <div class="product-info"><span class="num">03 / FLEXIBLE POSITIONING</span><h3>Box Cameras</h3><p>Axis box cameras provide a clearly visible, fixed angle of view for monitoring a precisely defined area. The range spans compact and flexible models through high-performance cameras with lens alternatives and options for demanding indoor or outdoor installations.</p><div class="product-families"><b>Product families</b><div class="family-tags"><span>AXIS M10 Series</span><span>AXIS M11 Series</span><span>AXIS P13 Series</span><span>AXIS P15 Series</span><span>AXIS Q16 Series</span><span>AXIS Q17 Series</span></div></div><a class="text-link" href="#contact" data-product="Box Cameras">Enquire about box cameras →</a></div>
+      </article>
+      <article class="product-card">
+        <div class="product-image"><img src="https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2024-04/q1795le_q1796le_angle_left_2212%20%288%29.png.webp?itok=n_CnyVKL" alt="Axis bullet network camera"></div>
+        <div class="product-info"><span class="num">04 / PERIMETER SECURITY</span><h3>Bullet Cameras</h3><p>Axis bullet cameras are designed for a wide range of applications, with outdoor-ready and water-resistant models available. Selected cameras offer high-resolution imaging, built-in IR illumination for round-the-clock surveillance, and lens options suited to both broad views and longer-distance monitoring.</p><div class="product-families"><b>Product families</b><div class="family-tags"><span>AXIS M20 Series</span><span>AXIS P14 Series</span><span>AXIS Q18 Series</span></div></div><a class="text-link" href="#contact" data-product="Bullet Cameras">Enquire about bullet cameras →</a></div>
+      </article>
+    </div>
+    <div class="category-detail"><h3>Choose a camera category for your application</h3><p>These are category-level selection pointers, not a substitute for checking an individual model's datasheet. Final selection should consider scene size, mounting position, lighting, weather exposure, image detail, network capacity, recording requirements and any required analytics.</p><div class="category-detail-grid"><div><strong>PTZ · Wide-area observation</strong><span>Consider for large open spaces, campuses, transport hubs and locations where operators may need to move the view or zoom in on activity.</span></div><div><strong>Dome · Discreet fixed-view coverage</strong><span>Consider for entrances, offices, retail spaces, corridors and other locations where a compact camera form is preferred.</span></div><div><strong>Box · Defined field of view</strong><span>Consider where a clearly visible camera and a specific viewing direction are useful, including tailored commercial or industrial installations.</span></div><div><strong>Bullet · Perimeter and outdoor use</strong><span>Consider for building perimeters, yards, parking areas, roads and other applications where a visible outdoor camera is suitable.</span></div><div><strong>Image quality and lighting</strong><span>Match resolution, lens, field of view, low-light performance, WDR and IR capability to the actual scene.</span></div><div><strong>Integration and operation</strong><span>Confirm compatibility with the video management platform, storage, network design, power and any third-party security systems.</span></div></div></div>
+    <p class="disclaimer">Product descriptions are concise summaries of the official Axis category pages. Product availability, specifications and features vary by model; consult Axis documentation for exact details.</p>
+  </div>
+</section>
+
+<section id="why-axis">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Intelligent network solutions</div>
+      <h2>More than video. Valuable operational insight.</h2>
+      <p class="lead">Axis network solutions can support security operations while helping organizations make better use of video and connected technology.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card"><div class="symbol">◉</div><h3>Safety and security</h3><p>Support monitoring and incident verification with network video solutions selected for the environment.</p></article>
+      <article class="why-card"><div class="symbol">⌁</div><h3>Business intelligence</h3><p>Use intelligent camera capabilities and analytics, where supported, to gain useful operational insights.</p></article>
+      <article class="why-card"><div class="symbol">＋</div><h3>Integrated solutions</h3><p>Plan camera deployments as part of a wider security system with suitable devices and integration partners.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-row"><div><h2>Planning a surveillance project?</h2><p>Tell us about your site and security requirements.</p></div><a class="btn light" href="#contact">Discuss your project</a></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Contact our team</div><h2>Let's discuss your security requirements.</h2><p class="lead">Replace the sample details below with your company information before publishing.</p></div>
+    <div class="contact-grid">
+      <div class="contact-details">
+        <h3 contenteditable="true" spellcheck="false">JpSmartTech</h3>
+        <p>Axis Communications security systems dealer and integrator in India.</p>
+        <div class="detail"><b>Call us</b><span contenteditable="true">+919885788990</span></div>
+        <div class="detail"><b>Email</b><span contenteditable="true">info@JpSmartTech.in</span></div>
+        <div class="detail"><b>Address</b><span contenteditable="true">2nd Floor BMH Building,Banajara Hills,Hyderabad, India</span></div>
+        <div class="detail"><b>Website</b><span contenteditable="true">www.JpSmartTech.in</span></div>
+      </div>
+      <div class="company-form">
+        <h3>Company details & enquiry setup</h3>
+        <p>These fields are editable placeholders in this preview. They do not submit or store information.</p>
+        <div class="fields">
+          <div class="field"><label for="companyName">Company name</label><input id="companyName" placeholder="Your registered company name"></div>
+          <div class="field"><label for="phone">Contact number</label><input id="phone" placeholder="+91"></div>
+          <div class="field"><label for="email">Business email</label><input id="email" type="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="website">Website</label><input id="website" placeholder="https://www.example.com"></div>
+          <div class="field full"><label for="address">Office address</label><textarea id="address" placeholder="Building, street, area, city, state, PIN, India"></textarea></div>
+          <div class="field full"><label for="interest">Product enquiry / project requirement</label><textarea id="interest" placeholder="The camera category or product family you are interested in"></textarea></div>
+          <div class="field full"><label for="wa">WhatsApp enquiry link (optional)</label><input id="wa" placeholder="https://wa.me/919885788990"></div>
+          <div class="field full"><label for="logoUpload2">Logo upload</label><input id="logoUpload2" type="file" accept="image/*"><div class="upload-help">You can also use the logo upload area in the header. Choose a transparent PNG or SVG for best results.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="footer-row"><span>© <span id="year"></span> JpSmartTech. All rights reserved.</span><span>Independent dealer / integrator website · India</span></div><div class="disclaimer">Axis Communications and AXIS are trademarks of Axis AB. This page is an independent dealer/integrator presentation and is not an official Axis Communications website. Product images are loaded from Axis-owned website assets; confirm image-use permissions and current brand guidelines before commercial publication. Category descriptions and product-family names are summarized from Axis category information. Replace all bracketed and sample company details before going live.</div></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+function previewLogo(file){
+  if(!file || !file.type.startsWith('image/')) return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    const img=document.getElementById('logoPreview');
+    img.src=e.target.result;img.hidden=false;
+    document.getElementById('logoPrompt').hidden=true;
+  };
+  reader.readAsDataURL(file);
+}
+document.getElementById('logoUpload').addEventListener('change',e=>previewLogo(e.target.files[0]));
+document.getElementById('logoUpload2').addEventListener('change',e=>previewLogo(e.target.files[0]));
+document.querySelectorAll('[data-product]').forEach(link=>{link.addEventListener('click',()=>{const field=document.getElementById('interest');if(field)field.value='I would like information about Axis '+link.dataset.product+'. Please contact me to discuss suitable models and project requirements.';});});
+</script>
+</body>
+</html>

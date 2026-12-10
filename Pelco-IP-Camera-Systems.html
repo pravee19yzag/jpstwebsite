@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pelco Security, supplied and integrated in India by JpSmartTech.">
+<title>Pelco CCTV Systems | JpSmarTech</title>
+<style>
+:root{--navy:#101923;--navy2:#1b2b3b;--ink:#202c37;--muted:#667684;--red:#e43d35;--pale:#f3f5f6;--line:#dce2e6;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:13px;min-width:230px}.logo-box{width:155px;height:52px;border-radius:1px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f8fafb;color:#71808d;font-size:11px;text-align:center;position:relative}
+.logo-box img{max-width:100%;max-height:100%;object-fit:contain}.logo-box input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.brand strong{display:block;font-size:14px;letter-spacing:.4px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:23px;font-size:12px;font-weight:700;color:#34424e}nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:12px 18px;border-radius:3px;font-size:12px;font-weight:800;transition:.2s}.btn:hover{background:#c92d27;transform:translateY(-1px)}
+.hero{background:linear-gradient(115deg,#0c151e 0%,#1b2c3b 62%,#364858 100%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-130px;top:-210px;width:570px;height:570px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}
+.hero-grid{min-height:495px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:62px 0;position:relative;z-index:1}
+.eyebrow,.kicker{font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--red)}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.05;letter-spacing:-1.8px;margin:17px 0 20px;max-width:680px}
+.hero p{font-size:17px;color:#d4dde4;max-width:590px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn.light{background:#fff;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #8795a1}
+.hero-art{height:330px;display:flex;align-items:center;justify-content:center;position:relative}
+.hero-art svg{width:100%;max-width:490px;height:320px;filter:drop-shadow(0 22px 20px #0008)}
+.hero-tag{position:absolute;right:0;bottom:2px;background:#ffffff17;border:1px solid #ffffff35;color:#dce5eb;padding:9px 13px;font-size:10px;border-radius:3px}
+.proof{border-bottom:1px solid var(--line);background:#fff}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}
+.proof-item{display:flex;gap:12px;align-items:center}.proof-icon{width:36px;height:36px;background:#fcebea;color:var(--red);border-radius:4px;display:grid;place-items:center;font-weight:900}
+.proof-item b{display:block;font-size:12px}.proof-item span{font-size:10px;color:var(--muted)}
+section{padding:82px 0}.section-head{max-width:760px;margin-bottom:36px}h2{font-size:clamp(28px,3.5vw,42px);line-height:1.13;letter-spacing:-1px;color:var(--navy);margin:9px 0 14px}.lead{font-size:15px;color:var(--muted);margin:0}
+.intro-grid{display:grid;grid-template-columns:1fr .9fr;gap:60px;align-items:center}.intro-copy p{font-size:14px;color:#586875}.intro-copy .statement{font-size:20px;line-height:1.45;color:var(--navy);font-weight:650}
+.intro-panel{background:var(--pale);padding:30px;border:1px solid var(--line);border-radius:5px}.intro-panel h3{margin:0 0 12px;color:var(--navy);font-size:20px}.intro-panel ul{padding-left:18px;color:#536371;font-size:13px;margin:0}.intro-panel li{margin:7px 0}
+.products{background:var(--pale)}.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.product-card{background:#fff;border:1px solid var(--line);border-radius:5px;overflow:hidden;display:grid;grid-template-columns:.85fr 1.15fr;min-height:285px;transition:.2s}
+.product-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #172a3a12}
+.product-visual{background:linear-gradient(145deg,#e9edf0,#f8fafb);display:flex;align-items:center;justify-content:center;padding:15px;min-height:260px}
+.product-visual svg{width:100%;max-width:245px;height:210px}
+.product-info{padding:25px 22px;display:flex;flex-direction:column;align-items:flex-start}
+.product-info .num{font-size:9px;letter-spacing:1.6px;color:var(--red);font-weight:900}
+.product-info h3{font-size:22px;margin:7px 0;color:var(--navy)}
+.product-info p{font-size:12px;color:var(--muted);margin:0 0 12px}
+.model-list{border-top:1px solid #e9eef1;padding-top:11px;margin-top:2px;width:100%}
+.model-list b{display:block;font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#5c6b77;margin-bottom:7px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}.chips span{font-size:9px;padding:4px 7px;background:#f1f3f5;color:#344655;border-radius:2px}
+.enquire{display:inline-flex;margin-top:15px;background:var(--red);color:white;padding:9px 12px;border-radius:3px;font-size:10px;font-weight:800}
+.silent{background:#111d29;color:white}.silent h2{color:#fff}.silent .lead{color:#bac6cf}.silent-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.silent-art{background:linear-gradient(145deg,#263747,#111b25);border:1px solid #42505b;border-radius:5px;padding:20px}.silent-art svg{width:100%;height:300px}
+.silent-copy p{font-size:14px;color:#c2cdd5}.silent-copy h3{font-size:24px;margin:10px 0;color:#fff}
+.silent-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}.silent-stat{border:1px solid #46535e;padding:13px;border-radius:3px}.silent-stat strong{display:block;font-size:21px;color:#ff746d}.silent-stat span{font-size:10px;color:#c0cbd3}
+.capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.cap{border:1px solid #3b4a56;border-radius:4px;padding:20px}.cap b{display:block;color:white;font-size:13px;margin-bottom:6px}.cap span{font-size:11px;color:#b9c5ce}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.why{padding:23px;border:1px solid var(--line);border-radius:4px}.why i{font-style:normal;color:var(--red);font-size:20px}.why h3{font-size:15px;color:var(--navy);margin:9px 0 5px}.why p{font-size:12px;color:var(--muted);margin:0}
+.cta{background:#e9edf0;padding:54px 0}.cta-row{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{margin:0 0 7px;font-size:29px}.cta p{margin:0;color:var(--muted);font-size:13px}
+.contact{background:#f6f8f9}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px}
+.contact-panel{background:#142332;color:white;padding:30px;border-radius:5px}.contact-panel h3{font-size:21px;margin:0 0 8px}.contact-panel p{font-size:12px;color:#c1ccd5}.detail{border-top:1px solid #ffffff25;padding:13px 0;font-size:12px}.detail b{display:block;color:#ff827c;font-size:9px;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.form-panel{background:white;border:1px solid var(--line);padding:28px;border-radius:5px}.form-panel h3{margin:0 0 4px;color:var(--navy)}.form-panel>p{font-size:11px;color:var(--muted);margin:0 0 18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field.full{grid-column:1/-1}.field label{display:block;font-size:10px;font-weight:800;color:#536574;margin-bottom:5px}.field input,.field textarea{width:100%;border:1px solid #d7dfe5;border-radius:3px;padding:11px;font:inherit;font-size:12px;background:#fcfdfe}.field textarea{min-height:80px;resize:vertical}.hint{font-size:9px;color:#788894;margin-top:5px}
+footer{background:#0b151e;color:#aab7c1;padding:23px 0;font-size:10px}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.legal{font-size:9px;color:#81909b;margin-top:12px}
+@media(max-width:850px){nav{gap:12px}.hero-grid{grid-template-columns:1fr}.hero-art{height:250px}.hero-art svg{height:250px}.intro-grid,.silent-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.product-card{grid-template-columns:1fr}.product-visual{min-height:190px}.product-visual svg{height:170px}}
+@media(max-width:600px){.wrap{width:calc(100% - 30px)}.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:10px 0}.brand{min-width:0}.brand small{display:none}nav{order:3;width:100%;overflow:auto;padding:8px 0;gap:18px}nav a{white-space:nowrap}.nav>.btn{padding:9px 11px}.hero-grid{padding:48px 0}.hero p{font-size:15px}.proof-grid{grid-template-columns:1fr;gap:13px}section{padding:60px 0}.product-grid,.why-grid,.capabilities{grid-template-columns:1fr}.product-card{grid-template-columns:.85fr 1.15fr}.product-visual{min-height:215px}.product-visual svg{height:170px}.product-info{padding:18px 14px}.product-info h3{font-size:19px}.cta-row{align-items:flex-start;flex-direction:column}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.silent-stats{grid-template-columns:1fr 1fr}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-980966753">
+</script>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-980966753');
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">
+    <div class="logo-box">
+  <img src="assets/logo.png" alt="JP SmartTech">
+</div>
+    <div><span style="font-size: 18px; font-weight: bold;">Pelco Security Systems</span></div>
+  </div>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#cameras">Cameras</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+919885788990">Click here to Call</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Pelco IP Cameras · Dealer & Integrator · India</div>
+    <h1>Security engineered for the real world.</h1>
+    <p>We are dealers and integrators for Pelco IP Cameras. From cameras made for rugged environments to discreet indoor models that are easy to install, Pelco IP cameras are engineered to meet your security needs.</p>
+    <div class="hero-actions"><a class="btn light" href="#cameras">Explore camera solutions</a><a class="btn outline" href="tel:+919885788990">Talk to our team</a></div>
+  </div>
+
+
+</div></section>
+
+<div class="proof"><div class="wrap proof-grid">
+  <div class="proof-item"><div class="proof-icon">01</div><div><b>Open-platform integration</b><span>ONVIF-conformant camera portfolio</span></div></div>
+  <div class="proof-item"><div class="proof-icon">02</div><div><b>Intelligent video</b><span>AI analytics and real-time alerts on selected models</span></div></div>
+  <div class="proof-item"><div class="proof-icon">03</div><div><b>Rugged product options</b><span>Weather-resistant and specialist enclosures</span></div></div>
+</div></div>
+
+<section id="about"><div class="wrap intro-grid">
+  <div class="intro-copy"><div class="kicker">Pelco IP camera solutions</div><h2>From discreet indoor coverage to mission-critical protection.</h2>
+    <p class="statement">Pelco's IP camera portfolio is designed to help protect people, facilities and critical operations across a wide range of environments.</p>
+    <p>Choose from compact dome cameras, outdoor bullet cameras, high-performance PTZ systems and specialist long-range thermal platforms. Selected models combine high-resolution imaging, intelligent analytics, infrared illumination and rugged environmental protection.</p>
+    <p>As your Pelco dealer and integration partner in India, <strong>JpSmartTech</strong> can help assess your site, identify suitable camera families and plan integration with your existing security infrastructure.</p>
+  </div>
+  <aside class="intro-panel"><h3>Designed around your security environment</h3><ul>
+    <li>Discreet cameras for offices, retail, hospitality and indoor spaces</li>
+    <li>Outdoor cameras for perimeter and wide-area coverage</li>
+    <li>PTZ cameras for active monitoring and target tracking</li>
+    <li>Specialist thermal and long-range systems for demanding sites</li>
+    <li>Integration options for ONVIF-conformant video management systems</li>
+  </ul></aside>
+</div></section>
+
+<section class="products" id="cameras"><div class="wrap">
+  <div class="section-head"><div class="kicker">Pelco camera portfolio</div><h2>Explore the camera families.</h2><p class="lead">Browse the main camera types and selected Pelco product families. Model capabilities and configurations vary; the details below are a product-family overview.</p></div>
+  <div class="product-grid">
+    <article class="product-card">
+      <div class="product-visual">
+  <img
+    src="assets/pelco-dome.jpg"
+    alt="Pelco Dome Camera"
+    style="width:100%; height:210px; object-fit:contain; display:block;"
+  >
+</div>
+      <div class="product-info"><span class="num">01 / DISCREET FIXED CAMERAS</span><h3>Dome Cameras</h3><p>Compact, low-profile cameras for indoor and outdoor surveillance. Selected models offer up to 4K video, Smart Analytics, IR illumination and IK10 impact resistance with IP66/67 weather protection.</p>
+        <div class="model-list"><b>Featured product families</b><div class="chips"><span>Sarix Value 2 Indoor Dome</span><span>Sarix Value 2 Outdoor Dome</span><span>Sarix Pro 4 Compact Dome</span><span>Sarix Enhanced 4 Series Dome</span><span>Sarix Enhanced 4P Series Dome</span><span>Sarix Professional 4 Series Dome</span><span>Sarix Value 2 Wedge</span></div></div>
+        <a class="enquire" href="#contact" data-product="Dome Cameras">Enquire about dome cameras →</a>
+      </div>
+    </article>
+    <article class="product-card">
+      <div class="product-visual">
+  <img
+    src="assets/pelco-bullet.jpg"
+    alt="Pelco Dome Camera"
+    style="width:100%; height:210px; object-fit:contain; display:block;"
+  >
+</div>
+      <div class="product-info"><span class="num">02 / PERIMETER & LONG-RANGE VIEW</span><h3>Bullet Cameras</h3><p>Purpose-built for expansive outdoor areas and perimeter surveillance. Selected models provide up to 4K imaging, built-in IR, Smart Analytics, True WDR and weather protection up to IP68/IPX9K.</p>
+        <div class="model-list"><b>Featured product families</b><div class="chips"><span>Sarix Value 2 Series Bullet</span><span>Sarix Enhanced 4 Series Bullet</span><span>Sarix Enhanced 4P Series Bullet</span><span>Sarix Professional 4 Series Bullet</span><span>ExSite Pro Bullet</span><span>ExSite Enhanced Thermal 2 Series</span><span>Esprit Anti-Corrosion Fixed</span></div></div>
+        <a class="enquire" href="#contact" data-product="Bullet Cameras">Enquire about bullet cameras →</a>
+      </div>
+    </article>
+    <article class="product-card">
+      <div class="product-visual">
+  <img
+    src="assets/pelco-ptz.jpg"
+    alt="Pelco Dome Camera"
+    style="width:100%; height:210px; object-fit:contain; display:block;"
+  >
+</div>
+      <div class="product-info"><span class="num">03 / ACTIVE MONITORING</span><h3>PTZ Cameras</h3><p>Pan, tilt and zoom systems for broad situational awareness, optical zoom and real-time object following. Selected models combine AI analytics, image stabilization, low-light performance and rugged housings.</p>
+        <div class="model-list"><b>Featured product families</b><div class="chips"><span>Spectra Enhanced 8 Series</span><span>Spectra Enhanced IR Look Up 7</span><span>Spectra Professional 2 Series</span><span>Ulisse Enhanced 2 Series</span><span>Esprit Compact</span><span>Esprit Anti-Corrosion</span><span>ExSite Enhanced 2 Series</span><span>ExSite Pro PTZ</span></div></div>
+        <a class="enquire" href="#contact" data-product="PTZ Cameras">Enquire about PTZ cameras →</a>
+      </div>
+    </article>
+    <article class="product-card">
+     <div class="product-visual">
+  <img
+    src="assets/pelco-special-ptz.jpg"
+    alt="Pelco Dome Camera"
+    style="width:100%; height:210px; object-fit:contain; display:block;"
+  >
+</div>
+      <div class="product-info"><span class="num">04 / SPECIALIST SECURITY</span><h3>Specialty & Rugged Cameras</h3><p>For challenging or hazardous environments, Pelco offers specialist thermal, bispectral, anti-corrosion, pressurized and explosion-proof camera configurations.</p>
+        <div class="model-list"><b>Featured product families</b><div class="chips"><span>ExSite Enhanced 2 Series</span><span>ExSite Pro</span><span>Esprit Anti-Corrosion</span><span>Sarix Thermal Enhanced 4 Series</span><span>Esprit Bispectral PTZ</span></div></div>
+        <a class="enquire" href="#contact" data-product="Specialty and Rugged Cameras">Enquire about rugged cameras →</a>
+      </div>
+    </article>
+  </div>
+  <p style="font-size:10px;color:#75838e;margin:18px 0 0">Call now for a free assesment of your requirement.</p>
+</div></section>
+
+<section class="silent" id="silent-sentinel"><div class="wrap">
+  <div class="silent-grid">
+    <div class="silent-copy"><div class="kicker">Pelco · Silent Sentinel</div><h2>Long-range vision for the most demanding missions.</h2>
+      <h3>Detect farther. Verify with precision.</h3>
+      <p>Silent Sentinel multi-sensor platforms combine long-range thermal and visible imaging with intelligent detection and tracking. Designed for demanding deployments such as border protection, coastlines, aviation, defense and critical infrastructure.</p>
+      <p>Configurations can combine thermal sensors, high-zoom visible cameras, radar cueing and optional laser rangefinders to support detection, tracking and verification across large areas.</p>
+      <div class="silent-stats"><div class="silent-stat"><strong>Up to 30 km</strong><span>Thermal detection claim on selected configurations</span></div><div class="silent-stat"><strong>2,400 mm</strong><span>Visible zoom option highlighted by Pelco</span></div></div>
+      <a class="btn light" href="#contact" data-product="Silent Sentinel long-range systems">Discuss a long-range project</a>
+    </div>
+    <div class="product-visual">
+  <img
+    src="assets/pelco-banner.jpg"
+    alt="Pelco Dome Camera"
+    style="width:100%; height:310px; object-fit:contain; display:block;"
+  >
+</div>
+  </div>
+  <div class="capabilities">
+    <div class="cap"><b>Thermal + visible imaging</b><span>Dual-sensor options support detection and visual verification in low visibility.</span></div>
+    <div class="cap"><b>Automatic target tracking</b><span>Selected systems can lock onto and follow moving targets with autofocus.</span></div>
+    <div class="cap"><b>Rugged deployment</b><span>Sealed, corrosion-resistant platforms for harsh weather and remote installations.</span></div>
+  </div>
+  <p style="font-size:9px;color:#95a4ae;margin:18px 0 0">Long-range figures depend on sensor, lens, target size, atmospheric conditions and configuration. The graphic is illustrative and not an exact product image.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><div class="kicker">Why work with our team</div><h2>Technology selection backed by integration planning.</h2><p class="lead">A successful camera deployment depends on more than the camera itself. Plan coverage, connectivity, storage, viewing and system interoperability together.</p></div>
+  <div class="why-grid">
+    <article class="why"><i>◉</i><h3>Application-led selection</h3><p>Match camera type, lens, resolution and environmental rating to the site and security objective.</p></article>
+    <article class="why"><i>⌁</i><h3>System integration</h3><p>Consider VMS compatibility, ONVIF profiles, network design, recording and operational workflows.</p></article>
+    <article class="why"><i>＋</i><h3>Project coordination</h3><p>Bring camera selection and deployment planning together for commercial and critical environments.</p></article>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap cta-row"><div><h2>Planning a Pelco camera deployment?</h2><p>Share your site conditions, coverage goals and integration requirements.</p></div><a class="btn" href="#contact">Start an enquiry</a></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-head"><div class="kicker">Contact our team</div><h2>Let's plan your security solution.</h2></div>
+  <div class="contact-grid">
+    <div class="contact-panel"><h3 contenteditable="true" spellcheck="false">JpSmartTech</h3><p>Pelco IP camera dealer and integration partner in India.</p>
+      <div class="detail"><b>Telephone</b><span contenteditable="true">+919885788990</span></div>
+      <div class="detail"><b>Email</b><span contenteditable="true">info@JpSmartTech.in</span></div>
+      <div class="detail"><b>Office address</b><span contenteditable="true">2nd Floor BMH Building,Banjara Hills,Hyderabad,Telangana - India</span></div>
+      <div class="detail"><b>Website</b><span contenteditable="true">www.JpSmartTech.in</span></div>
+    </div>
+    <div class="form-panel"><h3>Company details & enquiry setup</h3><p>Editable preview fields only. This static webpage does not transmit or store submissions.</p>
+      <div class="fields">
+        <div class="field"><label for="company">Company name</label><input id="company" placeholder="Registered company name"></div>
+        <div class="field"><label for="phone">Contact number</label><input id="phone" placeholder="+91"></div>
+        <div class="field"><label for="email">Business email</label><input id="email" type="email" placeholder="name@company.com"></div>
+        <div class="field"><label for="website">Website</label><input id="website" placeholder="https://www.example.com"></div>
+        <div class="field full"><label for="address">Office address</label><textarea id="address" placeholder="Building, street, area, city, state, PIN, India"></textarea></div>
+        <div class="field full"><label for="interest">Product / project enquiry</label><textarea id="interest" placeholder="Your camera category, model interest or project requirement"></textarea></div>
+        <div class="field full"><label for="logoUpload2">Upload company logo</label><input id="logoUpload2" type="file" accept="image/*"><div class="hint">A transparent PNG or SVG logo usually works best. The header logo upload also previews immediately.</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footrow"><span>© <span id="year"></span> JpSmartTech. All rights reserved.</span><span>Independent dealer / integrator presentation · India</span></div><div class="legal">Pelco and Silent Sentinel are trademarks of their respective owners. This is an independent dealer/integrator presentation and is not an official Pelco website. Product names and descriptions are used for identification and informational purposes. Product graphics in this preview are illustrative, not official Pelco product photographs. Confirm product availability, technical specifications, brand guidelines and image permissions before commercial publication.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function previewLogo(file){if(!file||!file.type.startsWith('image/'))return;const r=new FileReader();r.onload=e=>{const img=document.getElementById('logoPreview');img.src=e.target.result;img.hidden=false;document.getElementById('logoPrompt').hidden=true};r.readAsDataURL(file)}
+document.getElementById('logoUpload').addEventListener('change',e=>previewLogo(e.target.files[0]));
+document.getElementById('logoUpload2').addEventListener('change',e=>previewLogo(e.target.files[0]));
+document.querySelectorAll('[data-product]').forEach(a=>a.addEventListener('click',()=>{const f=document.getElementById('interest');if(f)f.value='I am interested in '+a.dataset.product+'. Please contact me to discuss suitable Pelco models and project requirements.'}));
+</script>
+</body></html>
